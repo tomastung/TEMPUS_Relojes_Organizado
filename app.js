@@ -1,6 +1,6 @@
 
 /* ====== CONFIGURACIÓN ====== */
-const WHATSAPP="573000000000";   // tu número con 57 adelante
+const WHATSAPP="573126934787";   // tu número con 57 adelante
 const RECARGO_1=50000;           // margen por unidad al comprar 1 o 2 relojes
 const RECARGO_PROMO=30000;       // margen por unidad al comprar 3 relojes o más
 const MIN_PROMO=3;               // desde 3 unidades se activa el precio por cantidad

@@ -111,11 +111,69 @@ const P=[
 ["sh9","Sanda","Negro y plateado, detalles rojos, correa negra",85000,SC],
 ["sh10","Sanda","Blanco y plateado, correa blanca",85000,SC],
 ["sh11","Sanda","Azul y oro rosa, correa azul",85000,SC],
-["sh12","Sanda","Negro, detalles rojos, correa negra",85000,SC]
-].map(([id,b,n,base,f,g])=>({id,brand:b,name:n,base,f,g:g||"hombre",img:IMG[id]||("imagenes/"+id+".jpg")}));
+["sh12","Sanda","Negro, detalles rojos, correa negra",85000,SC],
+["lo1","Réplica 1.1","Armaf Infinity Gold",85000,["Calidad 1.1 – Réplica", "Fragancia de inspiración floral, dulce y cálida", "Mayor concentración de esencia", "Mayor fijación y permanencia en la piel", "Presentación en caja de lujo"],"dama","locion"],
+["lo2","Réplica AAA","Montale Starry Nights (caja sencilla)",45000,["Calidad AAA – Réplica", "Fragancia unisex de inspiración oriental y floral", "Menor concentración de esencia: aroma más suave y ligero", "Fijación y duración moderadas", "Caja sencilla", "100 ml"],"unisex","locion"],
+["lo3","Réplica 1.1","Montale Starry Nights (caja de lujo y bolsita)",55000,["Calidad 1.1 – Réplica", "Fragancia unisex de inspiración oriental y floral", "Mayor concentración de esencia", "Mayor fijación y permanencia en la piel", "Caja de lujo con bolsita de lujo de cordones fucsias", "100 ml"],"unisex","locion"],
+["lo4","Réplica 1.1","Ari – Ariana Grande",65000,["Calidad 1.1 – Réplica", "Fragancia femenina, dulce y frutal", "Frasco facetado con pompón blanco", "Ideal para uso diario y ocasiones especiales"],"dama","locion"],
+["lo5","Réplica 1.1","Santal 33 – Le Labo",50000,["Calidad 1.1 – Réplica", "Fragancia unisex amaderada, intensa y sofisticada", "Tapa con acabado metálico y frasco de vidrio", "Se entrega sellada: la caja no se abre al entregar para no romper la etiqueta de seguridad"],"unisex","locion"],
+["lo6","Réplica 1.1","Stallion 53",55000,["Calidad 1.1 – Réplica", "Fragancia unisex amaderada, inspirada en Santal 33", "Eau de Parfum de 100 ml", "Frasco de vidrio con tapa metálica plateada", "Caja de lujo con etiqueta de seguridad: se entrega sellada"],"unisex","locion"],
+["lo7","Réplica 1.1","Invictus Onyx",50000,["Calidad 1.1 – Réplica", "Fragancia masculina fresca y enérgica", "100 ml", "Frasco tipo trofeo negro brillante con diseño marmolizado", "Atomizador integrado", "Empaque con detalles plateados"],"hombre","locion"],
+["lo8","Réplica 1.1","Invictus",50000,["Calidad 1.1 – Réplica", "Fragancia masculina fresca, cítrica y amaderada", "100 ml", "Frasco de vidrio tipo trofeo con tapa plateada", "Atomizador integrado", "Ideal para uso diario y ocasiones especiales"],"hombre","locion"],
+["lo9","Réplica 1.1","Invictus Platinum",50000,["Calidad 1.1 – Réplica", "Fragancia masculina fresca e intensa", "100 ml", "Frasco elegante con acabados plateados", "Aroma fresco y envolvente"],"hombre","locion"],
+["lo10","Réplica 1.1","Invictus Parfum",50000,["Calidad 1.1 – Réplica", "Fragancia masculina con notas frescas, lavanda y maderas", "100 ml", "Frasco tipo trofeo con tapa dorada", "Atomizador integrado y base de vidrio", "Empaque con detalles metalizados"],"hombre","locion"],
+["lo11","Réplica 1.1","Invictus Victory Elixir",50000,["Calidad 1.1 – Réplica", "Fragancia masculina intensa, dulce, cálida y amaderada", "100 ml", "Frasco tipo trofeo con degradado azul y negro y “V” dorada", "Atomizador integrado y base de vidrio grueso"],"hombre","locion"],
+["lo12","Réplica AAA","Good Girl Blush – Valentine’s Edition",45000,["Calidad AAA – Réplica", "Fragancia de dama, aroma suave y delicado", "80 ml", "Frasco en forma de tacón con corazones rojos, tacón dorado y tapa negra", "Empaque romántico Valentine’s Edition", "Fijación moderada"],"dama","locion"],
+["lo13","Réplica 1.1","Odyssey Wild One – Gold Edition",60000,["Calidad 1.1 – Réplica", "Eau de Parfum unisex, fresca, aromática, amaderada y sofisticada", "Salida: bergamota, limón y menta | Corazón: jengibre, cardamomo y pimienta negra", "Fondo: madera de cedro, ámbar y pachulí", "Frasco negro con detalles dorados y diseño de tigre"],"unisex","locion"],
+["lo14","Réplica 1.1","Armaf Odyssey Homme – White Edition",60000,["Calidad 1.1 – Réplica", "Eau de Parfum masculina con presentación en frasco y caja oscura", "Estilo moderno y elegante con atomizador spray", "Ideal para uso diario o regalo"],"hombre","locion"],
+["lo15","Réplica 1.1","Armaf Odyssey Wild One Gold Edition (Combo)",75000,["Calidad 1.1 – Réplica", "Combo exclusivo con fragancia Odyssey Wild One Gold Edition y bruma/mist corporal", "Presentación en negro y dorado con estética de tigre", "Ideal para potenciar la presencia y duración del aroma"],"unisex","locion"],
+["lo16","Réplica 1.1","Armaf Odyssey Mega – Limited Edition (Combo)",75000,["Calidad 1.1 – Réplica", "Combo exclusivo Odyssey Mega Limited Edition con perfume y body spray de 250 ml", "Aroma intenso y masculino de alta fijación", "Frasco y estuche amarillo con tapa negra, listos para regalar"],"hombre","locion"],
+["lo17","Réplica AAA","Dolce & Gabbana Light Blue (125 ml)",45000,["Calidad AAA – Réplica", "Eau de Toilette fresca y cítrica", "125 ml / 4.2 fl. oz.", "Frasco rectangular de vidrio con tapa azul y banda metálica plateada"],"dama","locion"],
+["lo18","Réplica 1.1","Dolce & Gabbana Light Blue – Referencia 1.1 (100 ml)",60000,["Referencia 1.1 – Réplica", "Eau de Toilette de 100 ml / 3.4 fl. oz.", "Presentación con caja en acabado tipo gamuza azul", "Frasco esmerilado con tapa azul y detalle metálico"],"dama","locion"],
+["lo19","Réplica 1.1","Lattafa Pride – Art of Universe (100 ml)",65000,["Calidad 1.1 – Réplica", "Eau de Parfum de 100 ml / 3.4 fl. oz.", "Frasco azul con placa metálica ilustrada del universo y planetas", "Caja azul con placa plateada de la línea Lattafa Pride"],"unisex","locion"],
+["lo20","Réplica 1.1","Phantom Parfum – Paco Rabanne",60000,["Calidad 1.1 – Réplica", "Presentación Parfum con frasco icónico en forma de robot negro mate", "Caja blanca con detalle plateado y silueta del robot", "Estilo moderno y llamativo"],"hombre","locion"],
+["lo21","Réplica 1.1","Phantom Eau de Toilette – Paco Rabanne",55000,["Calidad 1.1 – Réplica", "Eau de Toilette con frasco en forma de robot acabado plateado/cromado", "Atomizador integrado y caja plateada metalizada", "Ideal para uso diario"],"hombre","locion"],
+["lo22","Réplica 1.1","Odyssey Mandarin Sky – Limited Edition",60000,["Calidad 1.1 – Réplica", "Eau de Parfum edición limitada con notas cítricas y vibrantes", "Frasco con revestimiento azul y tapa/detalles naranja", "Estuche naranja con acentos azules"],"unisex","locion"],
+["lo23","Réplica 1.1","Odyssey Mandarin Sky – Limited Edition (Azul y Naranja)",60000,["Calidad 1.1 – Réplica", "Eau de Parfum edición limitada con presentación azul y naranja", "Frasco con revestimiento azul y tapa/detalles naranja", "Estuche naranja con acentos azules y atomizador spray"],"unisex","locion"],
+["lo24","Réplica 1.1","Musamam Black Intense – Lattafa",65000,["Calidad 1.1 – Réplica", "Presentación con frasco de vidrio oscuro y detalle en relieve de serpiente negra", "Estuche cilíndrico negro texturizado tipo piel/escamas", "Estilo intenso y sofisticado"],"unisex","locion"],
+["lo25","Réplica 1.1","Vulcan Feu – French Avenue",65000,["Calidad 1.1 – Réplica", "Frasco azul turquesa con acabados dorados y serpiente dorada enroscada", "Caja azul con ilustración dorada de serpiente", "Diseño llamativo y elegante"],"unisex","locion"],
+["lo26","Réplica 1.1","Vulcan – French Avenue (Black Edition)",65000,["Calidad 1.1 – Réplica", "Frasco negro mate con serpiente negra y detalles en rojo/plata", "Doble presentación/estuche con motivos de serpiente y textura tipo piel", "Estilo audaz e intenso"],"hombre","locion"],
+["lo27","Réplica 1.1","Elegance – Bharara (100 ml)",65000,["Calidad 1.1 – Réplica", "Eau de Parfum de 100 ml / 3.4 fl. oz.", "Frasco azul profundo con tapa y cuello metálico dorado", "Caja azul con detalles y logo dorado"],"hombre","locion"],
+["lo28","Réplica 1.1","Supremacy Collector's Edition – Afnan",70000,["Calidad 1.1 – Réplica", "Collector's Edition con frasco gris moteado tipo piedra y tapa/argolla negra", "Emblema metálico oscuro y caja negra con relieve", "Presentación de colección"],"hombre","locion"],
+["lo29","Réplica 1.1","Eclaire – Lattafa (100 ml)",75000,["Calidad 1.1 – Réplica", "Eau de Parfum de 100 ml / 3.4 fl. oz.", "Frasco y caja en tono crema/beige con acabado metálico dorado en forma de goteo", "Presentación en caja de lujo"],"dama","locion"],
+["lo30","Réplica 1.1","Eclaire Pistache – Lattafa (100 ml)",75000,["Calidad 1.1 – Réplica", "Eau de Parfum de 100 ml / 3.4 fl. oz. edición Pistache", "Frasco y estuche en verde pistache suave con acabado dorado metálico", "Presentación elegante con detalles dorados"],"dama","locion"],
+["lo31","Réplica 1.1","Cloud 2.0 – Ariana Grande (100 ml)",65000,["Calidad 1.1 – Réplica", "Eau de Parfum de 100 ml / 3.4 fl. oz.", "Frasco blanco y azul oscuro sobre base en forma de nube con tapa transparente", "Caja tornasolada/iridiscente con detalle de nube"],"dama","locion"],
+["lo32","Réplica 1.1","Miss Dior – Eau de Parfum",65000,["Calidad 1.1 – Réplica", "Eau de Parfum femenina con frasco de vidrio rectangular y lazo decorativo", "Caja blanca con marco y detalles dorados", "Estilo clásico y delicado"],"dama","locion"],
+["lo33","Réplica 1.1","Odyssey Mandarin Sky – Vintage Edition",60000,["Calidad 1.1 – Réplica", "Eau de Parfum Vintage Edition con frasco y caja en tono naranja/durazno", "Detalle ilustrado en el frasco y asa/tapa con textura trenzada", "Presentación distintiva con atomizador spray"],"unisex","locion"],
+["lo34","Réplica 1.1","Armaf Odyssey Artisto – Special Edition",60000,["Calidad 1.1 – Réplica", "Eau de Parfum Special Edition con frasco rojo y detalle tipo cuero", "Caja en rojo y negro con diseño vertical y logo ARMAF", "Presentación llamativa y moderna"],"hombre","locion"],
+["lo35","Réplica 1.1","Jean Paul Gaultier – Scandal Absolu",60000,["Calidad 1.1 – Réplica", "Frasco dorado con tapa característica y caja fucsia", "Presentación con atomizador spray"],"dama","locion"],
+["lo36","Réplica 1.1","Orientica Royal Collection – Noble",60000,["Calidad 1.1 – Réplica", "Frasco con estructura metálica dorada y estuche naranja", "Presentación de lujo con atomizador spray"],"unisex","locion"],
+["lo37","Réplica 1.1","Orientica – Amber Rouge",60000,["Calidad 1.1 – Réplica", "Frasco con rejilla dorada y acentos en tono rojo", "Presentación con atomizador spray"],"unisex","locion"],
+["lo38","Réplica 1.1","Orientica – Royal Amber",60000,["Calidad 1.1 – Réplica", "Frasco con rejilla dorada y detalles rojos", "Presentación con atomizador spray"],"unisex","locion"],
+["lp1","Mini 30 ml","Onlyyou Collection No. 8139 (mini 30 ml)",12000,["Fragancia mini de 30 ml", "Ideal para llevar en la cartera", "Excelente presentación", "Inspirada en lociones de nicho"],"unisex","locion"],
+["lp2","Mini 30 ml","Onlyyou Collection No. 8137 (mini 30 ml)",12000,["Fragancia mini de 30 ml", "Ideal para llevar en la cartera", "Excelente presentación", "Inspirada en lociones de nicho"],"unisex","locion"],
+["lp3","Réplica 1.1","Bleu de Chanel",55000,["Calidad 1.1 – Réplica", "100 ml", "Fragancia masculina aromática, amaderada y cítrica"],"hombre","locion"],
+["lp4","Réplica 1.1","Club de Nuit Intense",70000,["Calidad 1.1 – Réplica", "100 ml", "Fragancia masculina amaderada"],"hombre","locion"],
+["lp5","Réplica 1.1","Club de Nuit Oud",75000,["Calidad 1.1 – Réplica", "100 ml", "Lujo oriental: maderas oscuras, oud refinado, especias cálidas y un toque dulce de vainilla y ámbar"],"dama","locion"],
+["lp6","Réplica 1.1","Kalan",70000,["Calidad 1.1 – Réplica", "125 ml", "Notas florales, especiadas, cítricas y de madera: un elixir rico y audaz"],"hombre","locion"],
+["lp7","Réplica 1.1","Layton",80000,["Calidad 1.1 – Réplica", "100 ml", "Manzana jugosa y a la vez ácida, con lavanda que aporta frescura"],"hombre","locion"],
+["lp8","Réplica 1.1","Amber Oud Rouge – Al Haramain",65000,["Calidad 1.1 – Réplica", "100 ml", "Aroma dulce", "Caja sencilla"],"unisex","locion"],
+["lp9","Réplica 1.1","Amber Oud Gold Edition – Al Haramain",65000,["Calidad 1.1 – Réplica", "100 ml", "Aroma dulce", "Caja sencilla"],"hombre","locion"],
+["lp10","Réplica 1.1","Lapidus Pour Homme",60000,["Calidad 1.1 – Réplica", "100 ml", "Aromático, especiado, amaderado y ligeramente dulce, con salida cítrica fresca, corazón herbal-floral y fondo cálido y terroso"],"hombre","locion"],
+["lp11","Réplica 1.1","Scandal Absolu – Jean Paul Gaultier",55000,["Calidad 1.1 – Réplica", "100 ml", "Aroma intenso y muy seductor: mezcla dulce y cálida con toques florales y avainillados"],"dama","locion"],
+["lp12","Réplica 1.1","Orientica Royal Amber Noble",90000,["Calidad 1.1 – Réplica", "100 ml", "Caja de lujo", "Aroma dulce, elegante y lujoso, con un toque ambarado y cremoso"],"dama","locion"],
+["lp13","Réplica 1.1","Orientica Amber Rouge",90000,["Calidad 1.1 – Réplica", "100 ml", "Caja de lujo", "Notas de ámbar, dulce"],"unisex","locion"],
+["lp14","Réplica 1.1","Orientica Royal Amber",90000,["Calidad 1.1 – Réplica", "100 ml", "Caja de lujo", "Notas avainilladas y amaderadas"],"unisex","locion"],
+["lp15","Réplica 1.1","Orientica Exclusive Dania",130000,["Calidad 1.1 – Réplica", "100 ml", "Caja de lujo", "Notas de gardenia, melocotón y vainilla: fragancia floral de ámbar sofisticada y duradera"],"dama","locion"],
+["lp16","Réplica 1.1","Orientica Azure Fantasy",100000,["Calidad 1.1 – Réplica", "100 ml", "Caja de lujo", "Fresco, cítrico y aromático, con acordes amaderados"],"unisex","locion"],
+["lp17","Réplica 1.1","Orientica Amber Noir",90000,["Calidad 1.1 – Réplica", "100 ml", "Caja de lujo", "Notas de zanahoria y elemí, con lirio de los valles en el corazón"],"unisex","locion"],
+["lp18","Réplica 1.1","Bharara King (caja de lujo y perfumero)",110000,["Calidad 1.1 – Réplica", "100 ml", "Caja de lujo", "Incluye perfumero", "Salida de naranja y limón; fondo de vainilla, almizcle blanco y ámbar"],"hombre","locion"],
+["lp19","Réplica 1.1","Bharara Chocolate (caja de lujo y perfumero)",120000,["Calidad 1.1 – Réplica", "100 ml", "Caja de lujo", "Incluye perfumero", "Coñac y chocolate; base de benjuí, haba tonka y vainilla"],"unisex","locion"],
+["lp20","Réplica 1.1","Bharara Scarlet (caja de lujo y perfumero)",110000,["Calidad 1.1 – Réplica", "100 ml", "Caja de lujo", "Incluye perfumero", "Notas florales, cítricas y amaderadas"],"unisex","locion"]
+].map(([id,b,n,base,f,g,c])=>({id,brand:b,name:n,base,f,g:g||"hombre",c:c||"reloj",img:IMG[id]||("imagenes/"+id+".jpg")}));
 /* ====== LÓGICA ====== */
 const $=s=>document.querySelector(s),cop=n=>"$"+n.toLocaleString("es-CO");
-let cart={},pend={},fg="todos",fb="todas";const DESC=RECARGO_1-RECARGO_PROMO;const pq=id=>pend[id]||1;const ADM=location.hash=="#precios";
+let cart={},pend={},fg="todos",fb="todas",fc="reloj";const DESC=RECARGO_1-RECARGO_PROMO;const pq=id=>pend[id]||1;const ADM=location.hash=="#precios";
 try{cart=JSON.parse(localStorage.getItem("cart")||"{}")}catch(e){}
 const total=()=>Object.values(cart).reduce((a,b)=>a+b,0);
 // Precio final unitario: mayorista + $50.000 (1–2 unidades) o + $30.000 (3+).
@@ -123,11 +181,11 @@ const unit=(p,q=total())=>p.base+(q>=MIN_PROMO?RECARGO_PROMO:RECARGO_1);
 const save=()=>{try{localStorage.setItem("cart",JSON.stringify(cart))}catch(e){}};
 $("#heroimg").src=IMG["j8"];
 function grid(){
- const l=P.filter(p=>(fg=="todos"||p.g==fg)&&(fb=="todas"||p.brand==fb));
- $("#grid").innerHTML=l.length?l.map(p=>`<article class="card"><div class="ph${p.g=="pareja"?" sq":""}"><img src="${p.img}" alt="Reloj ${p.brand} ${p.name}" loading="lazy"></div><div class="bd"><span class="brand">${p.brand}</span>${p.id==="m16"?"<small class=\"code\">Código: MF16</small>":p.id==="m17"?"<small class=\"code\">Código: MF17</small>":""}<h3>${p.name}</h3>
+ const l=P.filter(p=>p.c==fc&&(fg=="todos"||p.g==fg||(p.g=="unisex"&&(fg=="hombre"||fg=="dama")))&&(fb=="todas"||p.brand==fb));
+ $("#grid").innerHTML=l.length?l.map(p=>`<article class="card"><div class="ph${p.g=="pareja"?" sq":""}"><img src="${p.img}" alt="${p.c=="reloj"?"Reloj":"Loción"} ${p.brand} ${p.name}" loading="lazy"></div><div class="bd"><span class="brand">${p.brand}</span>${p.id==="m16"?"<small class=\"code\">Código: MF16</small>":p.id==="m17"?"<small class=\"code\">Código: MF17</small>":""}<h3>${p.name}</h3>
  <details><summary>Características</summary><ul>${p.f.map(x=>`<li>${x}</li>`).join("")}</ul></details>
  <div class="price" data-p="${p.id}"></div><div class="hint" data-h="${p.id}"></div><div class="sub" data-a="${p.id}"></div>
- <div class="pick"><div class="ask">¿Cuántos quieres llevar?</div><div class="row"><div class="qty"><button data-q="-1" data-id="${p.id}" aria-label="Menos">−</button><span data-n="${p.id}">1</span><button data-q="1" data-id="${p.id}" aria-label="Más">+</button></div><button class="add" data-id="${p.id}">Agregar</button></div></div></div></article>`).join(""):`<div class="empty">No hay relojes con esos filtros.</div>`;
+ <div class="pick"><div class="ask">¿Cuántos quieres llevar?</div><div class="row"><div class="qty"><button data-q="-1" data-id="${p.id}" aria-label="Menos">−</button><span data-n="${p.id}">1</span><button data-q="1" data-id="${p.id}" aria-label="Más">+</button></div><button class="add" data-id="${p.id}">Agregar</button></div></div></div></article>`).join(""):`<div class="empty">${fc=="reloj"?"No hay relojes con esos filtros.":"Muy pronto tendremos esta sección."}</div>`;
 }
 function toast(m,gold){const d=document.createElement("div");d.className="toast"+(gold?" gold":"");d.textContent=m;$("#toasts").append(d);setTimeout(()=>d.remove(),3200)}
 function cards(){
@@ -137,23 +195,23 @@ function cards(){
   pe.classList.remove("price-pop"); void pe.offsetWidth; pe.classList.add("price-pop");
   if(ADM)$(`[data-a="${p.id}"]`).textContent=`VERIFICAR · ${p.id} · chat: ${cop(p.base)}`;$(`[data-n="${p.id}"]`).textContent=q;
   if(n>=MIN_PROMO){h.className="hint ok";h.textContent=`Promo activa: ${q} × ${cop(unit(p,n))} = ${cop(q*unit(p,n))}`}
-  else{h.className="hint";h.textContent=`Con ${MIN_PROMO-n} más en total, cada reloj baja ${cop(DESC)}`}});
+  else{h.className="hint";h.textContent=`Con ${MIN_PROMO-n} más en total, cada producto baja ${cop(DESC)}`}});
 }
 function draw(){
  const n=total(),ids=Object.keys(cart).filter(k=>cart[k]>0);
  $("#cnt").textContent=n;
  $("#cnt").classList.remove("count-pop"); void $("#cnt").offsetWidth; $("#cnt").classList.add("count-pop");
  $("#items").innerHTML=ids.length?ids.map(id=>{const p=P.find(x=>x.id==id),q=cart[id];return `<div class="it"><img src="${p.img}" alt=""><div><b>${p.brand} · ${p.name}</b><small>${cop(unit(p))} c/u</small><div class="qty"><button data-d="-1" data-id="${id}" aria-label="Quitar uno">−</button><span>${q}</span><button data-d="1" data-id="${id}" aria-label="Agregar uno">+</button></div></div><b>${cop(unit(p)*q)}</b></div>`}).join(""):`<p style="color:var(--mute);padding:20px 0">Tu carrito está vacío. Elige cuántos relojes quieres y toca Agregar.</p>`;
- const tip=$("#tip"),msg=n>=MIN_PROMO?`Promo activa: cada reloj te sale ${cop(DESC)} más barato. Llevas ${n}.`:n?`Llevas ${n}. Agrega ${MIN_PROMO-n} más y cada reloj baja ${cop(DESC)}.`:`Llevando ${MIN_PROMO} o más, cada reloj baja ${cop(DESC)}.`;
+ const tip=$("#tip"),msg=n>=MIN_PROMO?`Promo activa: cada producto te sale ${cop(DESC)} más barato. Llevas ${n}.`:n?`Llevas ${n}. Agrega ${MIN_PROMO-n} más y cada producto baja ${cop(DESC)}.`:`Llevando ${MIN_PROMO} o más, cada producto baja ${cop(DESC)}.`;
  tip.className="tip"+(n>=MIN_PROMO?" ok":"");tip.textContent=msg;
  $("#pg").style.width=Math.min(100,n/MIN_PROMO*100)+"%";
- $("#strip").textContent=n>=MIN_PROMO?`Promo activa: pagas ${cop(DESC)} menos por reloj`:n?`Llevas ${n} de ${MIN_PROMO}. Te faltan ${MIN_PROMO-n} para bajar ${cop(DESC)} por reloj`:`Llevando ${MIN_PROMO} o más relojes, cada uno baja ${cop(DESC)}`;
+ $("#strip").textContent=n>=MIN_PROMO?`Promo activa: pagas ${cop(DESC)} menos por producto`:n?`Llevas ${n} de ${MIN_PROMO}. Te faltan ${MIN_PROMO-n} para bajar ${cop(DESC)} por reloj`:`Llevando ${MIN_PROMO} o más productos, cada uno baja ${cop(DESC)}`;
  const t=ids.reduce((a,id)=>a+unit(P.find(x=>x.id==id))*cart[id],0);
  $("#tot").textContent=cop(t);$("#wa").disabled=!n;cards();
 }
 function set(id,d){const before=total();cart[id]=Math.max(0,(cart[id]||0)+d);if(!cart[id])delete cart[id];save();draw();
  const after=total(),p=P.find(x=>x.id==id);
- if(before<MIN_PROMO&&after>=MIN_PROMO)toast(`¡Promo activada! Cada reloj baja ${cop(DESC)}`,true);
+ if(before<MIN_PROMO&&after>=MIN_PROMO)toast(`¡Promo activada! Cada producto baja ${cop(DESC)}`,true);
  else if(before>=MIN_PROMO&&after<MIN_PROMO)toast(`Ya no tienes la promo. Agrega ${MIN_PROMO-after} más para recuperarla`);
  else if(d<0&&!cart[id])toast(`Quitaste ${p.brand} ${p.name} del carrito`)}
 const open=v=>{$("#dr").classList.toggle("on",v);$("#ov").classList.toggle("on",v);$("#dr").setAttribute("aria-hidden",!v)};
@@ -164,12 +222,13 @@ $("#open").onclick=()=>open(true);$("#close").onclick=$("#ov").onclick=()=>open(
 document.onkeydown=e=>{if(e.key=="Escape")open(false)};
 function seg(sel,key){$(sel).onclick=e=>{const b=e.target.closest("button");if(!b)return;[...$(sel).children].forEach(c=>c.setAttribute("aria-pressed",c==b));key(b);grid();cards()}}
 seg("#fg",b=>fg=b.dataset.g);seg("#fb",b=>fb=b.dataset.b);
+seg("#ft",b=>{fc=b.dataset.c;fb="todas";fg="todos";[...$("#fb").children].forEach((x,i)=>x.setAttribute("aria-pressed",i==0));[...$("#fg").children].forEach((x,i)=>x.setAttribute("aria-pressed",i==0));$("#fb").style.display=fc=="reloj"?"":"none";const bp=$("#fg [data-g='pareja']");if(bp)bp.style.display=fc=="reloj"?"":"none"});
 $("#wa").onclick=()=>{
  if(!$("#nm").value.trim()||!$("#ct").value.trim()){const tp=$("#tip");tp.className="tip err";tp.textContent="Escribe tu nombre y tu ciudad para enviar el pedido.";($("#nm").value.trim()?$("#ct"):$("#nm")).focus();toast("Falta tu nombre o ciudad");return}
  toast("Abriendo WhatsApp con tu pedido…",true);
  const ids=Object.keys(cart),n=total();let t=0;
  const lines=ids.map(id=>{const p=P.find(x=>x.id==id),s=unit(p)*cart[id];t+=s;return `• ${cart[id]} x ${p.brand} ${p.name} = ${cop(s)}`});
- const msg=`Hola, quiero hacer este pedido:\n${lines.join("\n")}\n\nTotal: ${cop(t)} (${n} relojes)\nNombre: ${$("#nm").value||"-"}\nEntrega: ${$("#ct").value||"-"}`;
+ const msg=`Hola, quiero hacer este pedido:\n${lines.join("\n")}\n\nTotal: ${cop(t)} (${n} productos)\nNombre: ${$("#nm").value||"-"}\nEntrega: ${$("#ct").value||"-"}`;
  window.open("https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(msg),"_blank");
 };
 grid();draw();
