@@ -307,7 +307,15 @@ const P=[
 ["go101","Adler","Gorra Adler",35000,GO,"unisex","gorra"],
 ["go102","Adler","Gorra Adler",35000,GO,"unisex","gorra"],
 ["go103","Adler","Gorra Adler",35000,GO,"unisex","gorra"],
-["go104","Adler","Gorra Adler",35000,GO,"unisex","gorra"]
+["go104","Adler","Gorra Adler",35000,GO,"unisex","gorra"],
+["gn1","NBA","Gorra NBA",32000,GO,"unisex","gorra"],
+["gn2","NBA","Gorra NBA",32000,GO,"unisex","gorra"],
+["gn3","NBA","Gorra NBA",32000,GO,"unisex","gorra"],
+["gn4","NBA","Gorra NBA",32000,GO,"unisex","gorra"],
+["gn5","NBA","Gorra NBA",32000,GO,"unisex","gorra"],
+["gn6","Adler Premium","Gorra Adler Premium",43000,GO,"unisex","gorra"],
+["gn7","Adler Premium","Gorra Adler Premium",43000,GO,"unisex","gorra"],
+["gn8","Adler Premium","Gorra Adler Premium",43000,GO,"unisex","gorra"]
 ].map(([id,b,n,base,f,g,c])=>({id,brand:b,name:n,base,f,g:g||"hombre",c:c||"reloj",img:IMG[id]||("imagenes/"+id+".jpg")}));
 /* ====== LÓGICA ====== */
 const $=s=>document.querySelector(s),cop=n=>"$"+n.toLocaleString("es-CO");
