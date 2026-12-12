@@ -315,7 +315,13 @@ const P=[
 ["gn5","NBA","Gorra NBA",32000,GO,"unisex","gorra"],
 ["gn6","Adler Premium","Gorra Adler Premium",43000,GO,"unisex","gorra"],
 ["gn7","Adler Premium","Gorra Adler Premium",43000,GO,"unisex","gorra"],
-["gn8","Adler Premium","Gorra Adler Premium",43000,GO,"unisex","gorra"]
+["gn8","Adler Premium","Gorra Adler Premium",43000,GO,"unisex","gorra"],
+["gv1","Miu Miu","Visera Miu Miu",42000,GO,"unisex","gorra"],
+["gv2","Miu Miu","Visera Miu Miu",42000,GO,"unisex","gorra"],
+["gv3","Miu Miu","Visera Miu Miu",42000,GO,"unisex","gorra"],
+["gv4","Alo","Visera Alo",28000,GO,"unisex","gorra"],
+["gv5","Alo","Visera Alo",28000,GO,"unisex","gorra"],
+["gv6","Alo","Visera Alo",28000,GO,"unisex","gorra"]
 ].map(([id,b,n,base,f,g,c])=>({id,brand:b,name:n,base,f,g:g||"hombre",c:c||"reloj",img:IMG[id]||("imagenes/"+id+".jpg")}));
 /* ====== LÓGICA ====== */
 const $=s=>document.querySelector(s),cop=n=>"$"+n.toLocaleString("es-CO");
